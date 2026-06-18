@@ -61,7 +61,6 @@ done
 
 echo "You guessed it in $GUESSES tries. The secret number was $SECRET_NUMBER. Nice job!"
 
-# ---------------- UPDATE DB ----------------
 
 if [[ -z "$USERNAME_EXIST" ]]
 then
